@@ -1,0 +1,67 @@
+/* Full Page Centering */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Counter Card */
+.counter-container {
+  background-color: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 350px;
+}
+
+/* Count Display */
+.counter-container h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Buttons Container */
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* Common Button Style */
+.button-group button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.button-group button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Individual Button Colors */
+.button-group button:nth-child(1) {
+  background-color: #4caf50;
+  color: white;
+}
+
+.button-group button:nth-child(2) {
+  background-color: #ff9800;
+  color: white;
+}
+
+.button-group button:nth-child(3) {
+  background-color: #f44336;
+  color: white;
+}

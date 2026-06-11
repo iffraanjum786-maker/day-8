@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.stopwatch-container {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 350px;
+}
+
+.stopwatch-container h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.time {
+  font-size: 3rem;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 25px ;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.button-group button {
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.start {
+  background-color: #22c55e;
+}
+
+.stop {
+  background-color: #ef4444;
+}
+
+.reset {
+  background-color: #3b82f6;
+}
+
+.button-group button:hover {
+  opacity: 0.9;
+}
